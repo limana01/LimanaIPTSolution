@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LimanaYoutubeViewer", "LimanaYoutubeViewer\LimanaYoutubeViewer.csproj", "{1F34A821-DA4E-4D20-8FED-A60226CD7511}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LimanaDomain", "LimanaDomain\LimanaDomain.csproj", "{8E0E15A0-9FF5-43E0-B3C6-A017861D83C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LimanaFramework", "LimanaFramework\LimanaFramework.csproj", "{43A255D5-787D-44F6-9864-0E868C55C693}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F34A821-DA4E-4D20-8FED-A60226CD7511}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F34A821-DA4E-4D20-8FED-A60226CD7511}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F34A821-DA4E-4D20-8FED-A60226CD7511}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F34A821-DA4E-4D20-8FED-A60226CD7511}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E0E15A0-9FF5-43E0-B3C6-A017861D83C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E0E15A0-9FF5-43E0-B3C6-A017861D83C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E0E15A0-9FF5-43E0-B3C6-A017861D83C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E0E15A0-9FF5-43E0-B3C6-A017861D83C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{43A255D5-787D-44F6-9864-0E868C55C693}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43A255D5-787D-44F6-9864-0E868C55C693}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43A255D5-787D-44F6-9864-0E868C55C693}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43A255D5-787D-44F6-9864-0E868C55C693}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {95C91BE2-41DA-4BE5-8361-FF069F934EA7}
+	EndGlobalSection
+EndGlobal
